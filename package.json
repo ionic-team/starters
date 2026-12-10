@@ -20,7 +20,7 @@
     "@ionic/prettier-config": "^3.1.0",
     "@ionic/utils-array": "^2.1.5",
     "@ionic/utils-fs": "^3.1.6",
-    "@types/fs-extra": "^9.0.13",
+    "@types/fs-extra": "^11.0.4",
     "@types/inquirer": "9.0.1",
     "@types/lodash": "^4.14.183",
     "@types/minimatch": "^3.0.5",
