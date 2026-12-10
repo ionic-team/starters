@@ -25,7 +25,7 @@
     "@types/lodash": "^4.14.183",
     "@types/minimatch": "^3.0.5",
     "@types/minimist": "^1.2.2",
-    "@types/node": "^18.7.6",
+    "@types/node": "^25.9.12",
     "@types/tar": "^6.1.2",
     "aws-sdk": "^2.1197.0",
     "colorette": "^2.0.19",
